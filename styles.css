@@ -1,0 +1,75 @@
+#background {
+    display: flex;
+    justify-content: space-evenly;
+    background-color: #191E41;
+    width: 500px;
+    height: 250px;
+    margin: 100px auto;
+    text-align: center;
+    border-radius: 5%;
+}
+
+.btn-design {
+    background-color:  #191E41;
+    border: 1px solid #9AA5CE;
+    color: #9AA5CE;
+    margin: 4px;
+    border-radius: 15%;
+    width: 38px;
+    height: 38px;
+       font-family: digital7;
+}
+
+.scoreboard {
+    max-width: 150px;
+    height: 100px;
+    background-color: black;
+    color: #f02c65;
+    margin: 15px;
+    display: flex;
+    font-size: 50px;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10%;
+    font-family: digital7;
+
+}
+
+.score-title{
+    color: #ffffff;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+button:hover{
+        border: 1px dashed #191E41;
+        color: #191E41;
+        background-color: #9AA5CE;
+}
+
+@font-face {
+    font-family: "digital7";
+    src: url("digital_7/digital-7.ttf");
+}
+
+body {
+    background-color: #9AA5CE;
+}
+
+#btn-ng{
+    display: block;
+    margin: 1px auto;
+    width: 200px;
+    height: 100px;
+    font-family:'Courier New', Courier, monospace;
+    font-size: xx-large;
+    background-color: #29c711;
+    border: 2px solid #144d0b;
+    color: #144d0b;
+    border-radius: 5%;
+}
+
+#btn-ng:hover{
+    background-color: #144d0b;
+    border: 2px solid #29c711;
+    color: #29c711;
+}
